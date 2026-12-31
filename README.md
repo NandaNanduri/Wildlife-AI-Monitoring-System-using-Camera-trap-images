@@ -3,6 +3,7 @@
 A web-based AI system that automates the analysis of camera trap images using deep learning, built as my final-year BSc Computer Science project at the University of Botswana.
 
 Supervised by Dr G. Anderson and co-supervised by Prof. Y. Ayalew.
+📄 Full project report: [NandaNanduriDetailedReport.pdf](NandaNanduriDetailedReport.pdf)
 
 ## Overview
 Camera traps produce thousands of images, far too many to review by hand. This system analyses each image in a single forward pass and predicts:
